@@ -132,6 +132,10 @@ Claude's free plan lets you try conversational patterns and basic file attachmen
 
 If you're not sure whether it's worth paying, start with the free plan and Chapter 1. You'll know quickly whether the tool is useful enough to justify the cost.
 
+## Presentations
+
+- **[Session 1: A practical workshop for writers, communicators, and strategists](presentation/session1.md)** — a 2-hour interactive session covering conversational patterns, markdown, and file-based workflows for non-technical audiences. Available as [slides (PDF)](presentation/session1.pdf).
+
 ## Contributing
 
 See [CLAUDE.md](CLAUDE.md) for project conventions and writing principles.
